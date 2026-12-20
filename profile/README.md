@@ -27,10 +27,10 @@ bloat. Just get the thing done.
 | | Tool | What it fixes | |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-coral.svg" width="14" height="14" alt=""> | **[TableUnfuck](https://github.com/debother/tableunfuck)** | Paste a messy table. Get a clean one back as rich text, Markdown, TSV or JSON, entirely in your browser. | **[Use it →](https://tableunfuck.com/)** |
-| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-blue.svg" width="14" height="14" alt=""> | **[WLANQR](https://github.com/debother/wlanqr)** | Turn your Wi-Fi password into a QR code and printable guest card. Everything stays in your browser. | **[Use it →](https://wlanqr.debother.com/)** |
-| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-purple.svg" width="14" height="14" alt=""> | **[SheetCompare](https://github.com/debother/SheetCompare)** | Compare two CSV, TSV or delimiter-separated tables by primary key and see exactly what changed. | **[Use it →](https://sheetcompare.debother.com/)** |
+| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-blue.svg" width="14" height="14" alt=""> | **[WLANQR](https://github.com/debother/wlanqr)** | Enter your Wi-Fi network details to create a QR code and printable guest card. Everything stays in your browser. | **[Use it →](https://wlanqr.debother.com/)** |
+| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-purple.svg" width="14" height="14" alt=""> | **[SheetCompare](https://github.com/debother/SheetCompare)** | Find differences between two CSV, TSV or delimiter-separated text files by matching a shared key column. Excel workbooks (.xlsx) are not supported. | **[Use it →](https://sheetcompare.debother.com/)** |
 | <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-coral.svg" width="14" height="14" alt=""> | **[SendPrep](https://github.com/debother/SendPrep)** | Clean up messy email recipient lists. Paste raw addresses, remove duplicates, and copy a clean list. | **[Use it →](https://sendprep.debother.com/)** |
-| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-coral.svg" width="14" height="14" alt=""> | **[LineUp](https://github.com/debother/LineUp)** | Put your list in order. Paste a messy list. Sort, deduplicate, and copy it back. | **[Use it →](https://lineup.debother.com/)** |
+| <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-coral.svg" width="14" height="14" alt=""> | **[LineUp](https://github.com/debother/LineUp)** | Paste a text list, sort it, remove duplicates, and copy the result. | **[Use it →](https://lineup.debother.com/)** |
 | <img src="https://raw.githubusercontent.com/debother/.github/main/profile/assets/utility-mark-blue.svg" width="14" height="14" alt=""> | **[WindowFit](https://github.com/debother/WindowFit)** | Put the address where the window is. Position an address for a German window envelope, write your letter, preview it and print it directly from your browser. | **[Use it →](https://windowfit.debother.com/)** |
 
 ## What's bothering you?
@@ -66,5 +66,5 @@ annoyances are exactly the right size.
 ---
 
 <div align="center">
-<sub><b><a href="https://debother.com">debother.com</a></b> · Small software for annoying problems.</sub>
+<sub><b><a href="https://debother.com">debother.com</a></b> · Small software for annoying problems. · <a href="https://debother.com/privacy/">Privacy</a> · <a href="https://debother.com/imprint/">Imprint</a></sub>
 </div>
